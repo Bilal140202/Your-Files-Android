@@ -68,3 +68,10 @@ Contributions to the project are welcome! To contribute or report issues, follow
 
 This project is open source. You can find the licensing information in the [LICENSE](LICENSE) file.
 
+---
+
+## Project status
+
+**Completed project** — verified in the portfolio audit of **7 November 2026** (README, codebase and project state reviewed).
+
+_Last verified: 7 November 2026_
