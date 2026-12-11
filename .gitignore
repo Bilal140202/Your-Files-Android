@@ -18,3 +18,7 @@ local.properties
 local.properties
 sentry.properties
 keystore.properties
+
+# Signing keys never belong in the repository
+*.jks
+*.keystore
