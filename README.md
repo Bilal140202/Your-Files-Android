@@ -4,6 +4,8 @@
 
 # Your Files
 
+> **Canonical repo: [Bilal140202/Your-Files-Redesign](https://github.com/Bilal140202/Your-Files-Redesign)**, which shipped v1.3.1. This repo holds the earlier v1.0.0 to v1.1.0 release line.
+
 Your Files is a free and open-source software for Android devices that helps users clean their phone storage by identifying and suggesting categories where they can reduce occupied space. It aims to address the problem of unnecessary data occupying a significant portion of mobile memory.
 
 <div align="center">
