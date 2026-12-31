@@ -18,6 +18,7 @@ import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -109,6 +110,7 @@ class MainActivity : AppCompatActivity() {
                     YourFilesApp(startDestination = com.yourfiles.manager.app.Routes.HOME)
                 }
             }
+            MaterialTheme { UpdatePrompt() }
         }
 
     }
